@@ -8,7 +8,7 @@ import java.awt.Toolkit;
 import java.awt.datatransfer.StringSelection;
 import java.awt.datatransfer.Clipboard;
 
-public class MapAddressFromBaseCopy extends GhidraScript {
+public class CalcMappingAddr extends GhidraScript {
 
     @Override
     protected void run() throws Exception {
